@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "sp322844-serpentine-higher",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/sp322844-serpentine-higher",
-  "site_url": "https://papers.trureturing.org/sp322844-serpentine-higher/",
   "doi": "10.5281/zenodo.24404952",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/sp322844-serpentine-higher",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/sp322844-serpentine-higher/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "sp322844-serpentine-higher"
 }
