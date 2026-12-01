@@ -20,9 +20,9 @@
   "sha256": {
     "CHANGELOG.md": "edf3b99be7d208b272c5bac94534d0d3a3e61d39bdfedb72d00110f400c9d8b6",
     "CITATION.cff": "7b3bd464ddae6e869fc1f7fb4f311a088ce5d6bf72dea4f73874d579607d8ba6",
-    "CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "5d3e38d74f3a96d035a32448552316ba265146a9c5e3bfb94925f243bc145862",
+    "README.md": "36032e705c1a3e8a7d439b89b50e819b5978363e66a876d5d40f6ce6ad05a4d3",
     "formalization/nodes.json": "1c8531021ac9451a4e9d53fa41e50c7fa163c0049c7cfa212eb3e5798d78b4b6",
     "manuscript/sp322844-serpentine-higher-v2/README.md": "c24eff11d473b0ea53505fb06c8dda45dbf2c3abfe505035d24e05ad7f65bae9",
     "manuscript/sp322844-serpentine-higher-v2/checks.json": "1a5df6a9cc3c7f98284bc00ee6b7a03a31a150d4da2d161dcd9a673051b5bc36",
@@ -34,5 +34,5 @@
     "paper.pdf": "a8a0bd95a2f979eb2be1ef4f668ca0cf1757f5712f647713210f406d7dac3551",
     "source.archive": "5ab78eeaaa950c63e8688f2ee2e77c172d3fa1e38fd0aba097ca994e44be7719"
   },
-  "snapshot_identity": "ed3d85c8a1f6da19a29de770e36c0000923f924aa6b297f4f218a95b164e1671"
+  "snapshot_identity": "963c5dc6c81f663c4a60d431869d9b5fb18a967e69133db7f1be03616c4a72d7"
 }
